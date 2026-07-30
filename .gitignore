@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+
+# AI Models (Whisper, Argos, etc)
+ai_models/
+downloads/
+
+# Media & Subtitle outputs (Privacy & Space)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+*.wav
+*.mp3
+*.srt
+*.vtt
+
+# PyInstaller
+*.spec
+
+# IDE
+.idea/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Compiled
+*.so
